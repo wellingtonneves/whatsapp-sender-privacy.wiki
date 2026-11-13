@@ -18,6 +18,9 @@ Para oferecer suas funcionalidades, o WhatsApp Sender pode processar:
 
 - **Nome e e-mail:** identificação e autenticação dos usuários.
 - **Credenciais de acesso:** utilizadas para autenticação, com proteção adequada das senhas.
+- **Contatos e grupos:** seleção dos destinatários das mensagens.
+- **Mensagens e anexos:** processamento dos conteúdos enviados pelo usuário.
+- **Histórico de operações:** acompanhamento de lotes, progresso e prevenção de envios duplicados.
 - **Dados técnicos:** configurações, tokens de autenticação e informações necessárias ao funcionamento.
 
 O tratamento dessas informações está relacionado às funcionalidades da extensão.
@@ -28,6 +31,7 @@ As informações são utilizadas para:
 
 - Autenticar usuários.
 - Permitir a integração com o WhatsApp Web.
+- Gerenciar contatos e grupos.
 - Executar envios solicitados pelo usuário.
 - Acompanhar o progresso das operações.
 - Evitar mensagens duplicadas.
@@ -44,7 +48,7 @@ Informações podem ser transmitidas ao servidor da aplicação e aos serviços 
 
 Não compartilhamos informações pessoais com anunciantes ou corretores de dados para fins comerciais.
 
-5. Armazenamento e segurança
+## 5. Armazenamento e segurança
 
 O WhatsApp Sender pode armazenar informações no navegador e no servidor para permitir autenticação, gerenciamento de sessões, histórico e continuidade das operações.
 
@@ -52,60 +56,58 @@ Buscamos utilizar mecanismos de autenticação e medidas técnicas de segurança
 
 Nenhum sistema conectado à internet é completamente livre de riscos.
 
-6. Permissões da extensão
+## 6. Permissões da extensão
 
 A extensão utiliza permissões do Google Chrome necessárias para:
 
-Armazenar configurações e dados de sessão.
-
-Comunicar-se com a API do WhatsApp Sender.
-
-Integrar funcionalidades com o WhatsApp Web.
-
-Executar operações solicitadas pelo usuário.
+- Armazenar configurações e dados de sessão.
+- Comunicar-se com a API do WhatsApp Sender.
+- Integrar funcionalidades com o WhatsApp Web.
+- Executar operações solicitadas pelo usuário.
 
 Essas permissões são destinadas ao funcionamento da ferramenta e não à coleta de dados para publicidade.
 
-7. Direitos dos usuários
+## 7. Direitos dos usuários
 
 Os usuários podem solicitar, conforme a legislação aplicável:
 
-Informações sobre o tratamento de seus dados.
-
-Acesso aos seus dados pessoais.
-
-Correção de informações incorretas.
-
-Exclusão de dados pessoais, quando aplicável.
+- Informações sobre o tratamento de seus dados.
+- Acesso aos seus dados pessoais.
+- Correção de informações incorretas.
+- Exclusão de dados pessoais, quando aplicável.
 
 A desinstalação da extensão não implica necessariamente a exclusão de informações armazenadas no servidor.
 
 As solicitações podem ser encaminhadas ao responsável pelo projeto.
 
-8. Uso responsável
+## 8. Uso responsável
 
 O WhatsApp Sender deve ser utilizado respeitando a privacidade dos destinatários, a legislação aplicável e os termos de utilização do WhatsApp.
 
 Não incentivamos o envio de spam, mensagens não solicitadas, fraudes ou qualquer atividade abusiva.
 
-9. Projeto gratuito e compromisso com a privacidade
+## 9. Projeto gratuito e compromisso com a privacidade
 
 O WhatsApp Sender nasceu da vontade de compartilhar conhecimento e ajudar outras pessoas por meio da tecnologia.
 
-Nosso objetivo é ajudar, não comercializar informações pessoais.
+**Nosso objetivo é ajudar, não comercializar informações pessoais.**
 
 A extensão é disponibilizada gratuitamente e não utiliza dados dos usuários como fonte de receita.
 
-10. Atualizações desta política
+## 10. Atualizações desta política
 
 Esta Política de Privacidade poderá ser atualizada para refletir melhorias na extensão, mudanças em suas funcionalidades ou exigências legais.
 
 A versão mais recente será disponibilizada nesta página.
 
-11. Contato
+## 11. Contato
 
-Responsável: Prof. Wellington
-Projeto: WhatsApp Sender
-Instagram: [@appsai_with_wellington](https://www.instagram.com/appsai_with_wellington/)
+**Responsável:** Prof. Wellington  
+**Projeto:** WhatsApp Sender  
+**Instagram:** [[@appsai_with_wellington](https://www.instagram.com/appsai_with_wellington/)](https://www.instagram.com/appsai_with_wellington/)
 
-E-mail para solicitações de privacidade: profwellington.dias@outlook.com
+**E-mail para solicitações de privacidade:** profwellington.dias@outlook.com
+
+---
+
+*Esta Política de Privacidade aplica-se à extensão WhatsApp Sender para Google Chrome e aos serviços associados necessários ao seu funcionamento.*
